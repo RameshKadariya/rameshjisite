@@ -1262,6 +1262,12 @@ section {
 /* ============================================
    RESPONSIVE
    ============================================ */
+
+/* Particle Background - HIDDEN */
+#particles {
+    display: none !important;
+}
+
 @media (max-width: 968px) {
     .hero-title {
         font-size: 3.5rem;
