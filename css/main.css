@@ -1259,8 +1259,106 @@ section {
 }
 
 /* ============================================
-   RESPONSIVE
+   WORK EXPERIENCE SECTION
    ============================================ */
+.experience {
+    background: var(--bg-alt);
+}
+
+.experience-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.experience-item {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.experience-item:hover {
+    border-color: var(--primary);
+}
+
+.experience-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-alt);
+    border: 2px solid var(--border);
+}
+
+.experience-content {
+    flex: 1;
+}
+
+.experience-header h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.experience-company {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 0.3rem;
+}
+
+.experience-date {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+}
+
+.experience-description p {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.experience-description ul {
+    list-style: none;
+    padding: 0;
+}
+
+.experience-description li {
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+    line-height: 1.6;
+}
+
+.experience-description li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .experience-item {
+        flex-direction: column;
+    }
+    
+    .experience-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+}
 
 /* Particle Background - HIDDEN */
 #particles {
