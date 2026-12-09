@@ -1259,73 +1259,116 @@ section {
 }
 
 /* ============================================
-   WORK EXPERIENCE SECTION
+   WORK EXPERIENCE SECTION - TIMELINE STYLE
    ============================================ */
 .experience {
-    background: var(--bg-alt);
+    background: var(--bg);
 }
 
 .experience-timeline {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 3rem;
+    position: relative;
+    padding-left: 50px;
+}
+
+.experience-timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border-dark);
 }
 
 .experience-item {
     background: var(--bg);
-    border: 1px solid var(--border);
+    border: 2px solid var(--border);
     padding: 2rem;
-    display: flex;
-    gap: 2rem;
-    align-items: flex-start;
+    margin-bottom: 3rem;
+    position: relative;
+    margin-left: 30px;
 }
 
 .experience-item:hover {
     border-color: var(--primary);
+    box-shadow: 0 4px 20px var(--shadow);
 }
 
-.experience-icon {
-    font-size: 3rem;
-    flex-shrink: 0;
-    width: 80px;
-    height: 80px;
+.experience-item::before {
+    content: '';
+    position: absolute;
+    left: -42px;
+    top: 30px;
+    width: 20px;
+    height: 20px;
+    background: var(--primary);
+    border: 3px solid var(--bg);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.experience-header {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg-alt);
-    border: 2px solid var(--border);
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
-.experience-content {
-    flex: 1;
-}
-
-.experience-header h3 {
+.experience-title h3 {
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
 
 .experience-company {
-    display: block;
-    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
     font-weight: 600;
     color: var(--primary);
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.experience-company a {
+    color: var(--primary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.experience-company a:hover {
+    text-decoration: underline;
+}
+
+.experience-location {
+    font-size: 0.95rem;
+    color: var(--text-muted);
 }
 
 .experience-date {
-    display: block;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: var(--bg-dark);
+    color: var(--text-light);
     font-size: 0.9rem;
-    color: var(--text-muted);
-    margin-bottom: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.experience-description {
+    margin-top: 1.5rem;
 }
 
 .experience-description p {
     margin-bottom: 1rem;
-    line-height: 1.7;
+    line-height: 1.8;
+    color: var(--text-muted);
 }
 
 .experience-description ul {
@@ -1334,10 +1377,10 @@ section {
 }
 
 .experience-description li {
-    padding-left: 1.5rem;
-    margin-bottom: 0.8rem;
+    padding-left: 2rem;
+    margin-bottom: 1rem;
     position: relative;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 .experience-description li::before {
@@ -1346,17 +1389,49 @@ section {
     left: 0;
     color: var(--primary);
     font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.experience-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.experience-tag {
+    padding: 0.4rem 1rem;
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    font-size: 0.85rem;
+    font-weight: 600;
 }
 
 @media (max-width: 768px) {
+    .experience-timeline {
+        padding-left: 30px;
+    }
+    
+    .experience-timeline::before {
+        left: 10px;
+    }
+    
     .experience-item {
+        margin-left: 20px;
+    }
+    
+    .experience-item::before {
+        left: -32px;
+        width: 16px;
+        height: 16px;
+    }
+    
+    .experience-header {
         flex-direction: column;
     }
     
-    .experience-icon {
-        width: 60px;
-        height: 60px;
-        font-size: 2rem;
+    .experience-date {
+        align-self: flex-start;
     }
 }
 
