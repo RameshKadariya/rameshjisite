@@ -195,8 +195,7 @@ body {
     position: relative;
     padding: 2rem;
     background: var(--bg);
-    margin-top: -80px;
-    padding-top: 100px;
+    padding-top: 120px;
 }
 
 .hero-content {
